@@ -8,4 +8,10 @@ The purpose is to display photos on a map. Further improvements can include:
 
 [Visualising Photo Geolocation Data Using Python](https://betterprogramming.pub/visualising-photo-geolocation-data-using-python-73ac47059112)
 
+# GPT projects
+
+[GPT overview](https://platform.openai.com/docs/models/overview)
+
+[The Moderation models are designed to check whether content complies with OpenAI's usage policies](https://platform.openai.com/docs/models/moderation)
+
 
