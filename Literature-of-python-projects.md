@@ -1,4 +1,4 @@
-**Photo Management**
+# **Photo Management**
 
 The purpose is to display photos on a map. Further improvements can include:
 * show an animated path sequence based on time
